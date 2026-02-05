@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drink</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="search-box">
+        <input id="searchInput" type="text" placeholder="Search drink" />
+        <button onclick="searchDrink()">Search</button>
+    </div>
+    <div class="container">
+        <div id="drinkContainer" class="drinks"></div>
+
+        <div class="group">
+            <h3 id="totalCart">Total Cart: 0</h3>
+            <ul id="groupList"></ul>
+        </div>
+    </div>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h3 id="modalName"></h3>
+            <p><b>Category:</b> <span id="modalCategory"></span></p>
+            <p><b>Alcoholic:</b> <span id="modalAlcohol"></span></p>
+            <p><b>Glass:</b> <span id="modalGlass"></span></p>
+            <p><b>Instructions:</b> <span id="modalIns"></span></p>
+            <button onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
